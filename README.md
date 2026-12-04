@@ -51,13 +51,6 @@ Các số liệu sau được đọc từ những tệp đang có trong thư m�
 - **Vật tư:** 5 mặt hàng; 2 mặt hàng đang dưới ngưỡng tối thiểu (`CON-MOU-01` và `CON-USB-01`) theo dữ liệu hiện tại.
 - **Minh chứng:** Có 7 tệp ảnh trong `Screenshots/`; ảnh Outlook hiện có phần mở rộng `.jpg`.
 
-## Lưu ý về dữ liệu và phạm vi
-
-- Tệp dữ liệu đang có là CSV (`IT_Assets.csv`, `IT_Consumables.csv`), không phải Excel `.xlsx` như một số sơ đồ ban đầu có thể mô tả.
-- Bản xuất JSM có hai cột cùng tên `Comment`; một số công cụ nhập CSV yêu cầu tên cột duy nhất nên cần làm sạch tiêu đề trước khi xử lý bằng các công cụ đó.
-- README chỉ tổng hợp những tệp hiện diện; không suy diễn số liệu dashboard hoặc SLA thực tế ngoài những gì được ghi trong dữ liệu và ảnh minh chứng.
-- Ảnh và số liệu là ảnh chụp tại thời điểm lưu trong kho. Hãy cập nhật lại khi có lần xuất dữ liệu mới.
-
 ## Cách sử dụng
 
 1. Mở `Data/` để xem các bản xuất và danh mục hiện có.
